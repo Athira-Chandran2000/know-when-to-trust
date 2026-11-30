@@ -1,7 +1,7 @@
 data_root: /kaggle/input/datasets/athira4224/prostate-dataset/prostate158_train
 cache_dir: /kaggle/working/cache
 seed: 0
-prompt_batch: 4          # prompts sent to VoxTell per call (keeps GPU memory safe)
+prompt_batch: 4          
 targets:
   gland:
     prompt: "prostate"
